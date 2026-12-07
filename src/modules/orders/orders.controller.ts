@@ -1,6 +1,5 @@
 import { Controller, Get, Post, Body } from "@nestjs/common";
 import { OrdersService, type Order } from "./orders.service";
-// Bentuk body request pembuatan order
 interface CreateOrderDto {
   userId: number;
   productId: number;
